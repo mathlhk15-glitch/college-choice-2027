@@ -1,0 +1,1 @@
+DU[5]={"m":{"v":"감신대","r":"서울","k":"사립","ul":["감리교신학대학교"],"fee":[6941300],"sc":[[[7,120],[11,143],[11,160]]],"lv":null,"free":[],"lk":["https://www.mtu.ac.kr/mtu/contents/view.do?mId=175","mtu.ac.kr","https://www.academyinfo.go.kr/popup/pubinfo1690/list.do?schlId=0000050"],"jg":null},"q":[["신학부","신학대학",0,[[61,925],[69,849],[56,786]],["노인복지기관경영특론","인간관계론세미나"],0,"",0,0]]};
