@@ -1,0 +1,1 @@
+DU[154]={"m":{"v":"우송대(산업대)","r":"대전","k":"사립","ul":["우송대학교(산업대)"],"fee":[0],"sc":[0],"lv":null,"free":[],"lk":["https://ent.wsu.ac.kr/main/index.jsp","wsu.ac.kr","https://www.academyinfo.go.kr/popup/pubinfo1690/list.do?schlId=0000240"],"jg":null},"q":[["일본학과","",[[0,1,1,0,null],0,0],0,0,0,"",0,0]]};
